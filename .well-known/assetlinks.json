@@ -4,7 +4,10 @@
     "target": {
       "namespace": "android_app",
       "package_name": "com.gotchagotcha",
-      "sha256_cert_fingerprints": ["TODO_PASTE_PLAY_APP_SIGNING_SHA256_FINGERPRINT"]
+      "sha256_cert_fingerprints": [
+        "55:D2:05:F3:1D:C9:C4:89:6A:46:8F:47:5B:02:F0:E9:21:A8:5D:BA:E6:CA:0C:F1:62:9E:80:E2:78:36:6B:98",
+        "TODO_PASTE_PLAY_APP_SIGNING_SHA256_FINGERPRINT"
+      ]
     }
   }
 ]
