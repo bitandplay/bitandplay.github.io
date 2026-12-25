@@ -28,7 +28,7 @@ h3 { font-size: 1.05rem; margin: 28px 0 12px; }
 .dots { display: flex; gap: 4px; flex: none; }
 .dots i { width: 11px; height: 11px; border-radius: 50%; background: var(--well); border: 1px solid var(--line); }
 .dots i.on { background: var(--accent); border-color: var(--accent); }
-.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 14px; }
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(max(150px, 21%), 1fr)); gap: 14px; }
 .shots figure { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 8px; }
 .shots img { display: block; width: 100%; height: auto; border-radius: 14px; }
 .shots figcaption { padding: 8px 4px 4px; font-size: .875rem; color: var(--dim); line-height: 1.45; }
