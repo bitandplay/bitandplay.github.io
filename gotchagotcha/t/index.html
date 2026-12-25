@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>갓차갓차 · 친구와 비교</title>
+  <meta property="og:title" content="갓차갓차 · 친구와 비교">
+  <meta property="og:description" content="친구의 도장 달성률을 보고 비교해 보세요 · Compare stamp books with a friend">
+  <meta property="og:image" content="https://bitandplay.github.io/gotchagotcha/img/og-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" href="../img/icon.png">
+  <link rel="stylesheet" href="../paper.css">
+</head>
+<body>
+<main class="wrap narrow center">
+  <a href="/gotchagotcha/"><img class="icon" src="../img/icon.png" alt="갓차갓차 GotchaGotcha" width="96" height="96"></a>
+  <h1 data-en="Compare with a friend">친구와 비교</h1>
+  <p id="message" class="card" hidden></p>
+  <noscript><p class="card">이 페이지를 보려면 자바스크립트를 켜 주세요. Please turn on JavaScript.</p></noscript>
+  <section id="card" class="card" hidden>
+    <p id="who" class="who"></p>
+    <p id="rate" class="rate"></p>
+    <p id="when" class="dim"></p>
+  </section>
+  <p id="noapp" class="note" data-en="The app isn’t installed on this phone yet." hidden>이 휴대폰에는 아직 앱이 없어요.</p>
+  <a id="open" class="btn primary" data-en="Open in the app" hidden>앱에서 열기</a>
+  <a class="btn" data-store></a>
+  <p id="again" class="note" data-en="After installing, tap the link once more. Then you can compare your stamps." hidden>앱을 설치한 뒤에는 링크를 한 번 더 눌러 주세요. 그때 서로의 도장을 비교할 수 있어요.</p>
+  <ul id="games" class="games"></ul>
+  <footer><a href="/gotchagotcha/" data-en="About the app">앱 소개</a><a href="/privacy-policy/">개인정보처리방침 · Privacy Policy</a></footer>
+</main>
+<script src="../site.js"></script>
+<script src="games.js"></script>
+<script src="code.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

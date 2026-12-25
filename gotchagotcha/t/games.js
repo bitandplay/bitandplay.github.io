@@ -1,0 +1,28 @@
+/* The pages of the stamp book in the app's order (Trophy Page): id, Korean name, English name. Only ever add at the end. */
+'use strict';
+const GAMES = [
+  ["app", "앱 전체", "The whole app"],
+  ["tanks", "탱크 배틀", "Tank Battle"],
+  ["racer", "플라즈마 레이서", "Plasma Racer"],
+  ["voyage", "별빛 항해", "Star Voyage"],
+  ["gunship", "건쉽 디펜스", "Gunship Defense"],
+  ["petal", "꽃잎 수호대", "Petal Guard"],
+  ["sniper", "마지막 기적", "Last Whistle"],
+  ["kungfu", "묵권", "Ink Fist"],
+  ["market", "달밤 야시장", "Moonlight Market"],
+  ["deep", "심해 8분", "Deep Sea 8 Minutes"],
+  ["bash", "우당탕 세 버튼", "Three Button Mayhem"],
+  ["gomoku", "오목", "Gomoku"],
+  ["chess", "체스", "Chess"],
+  ["janggi", "장기", "Janggi"],
+  ["connect4", "커넥트 포", "Connect Four"],
+  ["checkers", "체커", "Checkers"],
+  ["reversi", "리버시", "Reversi"],
+  ["blocks", "블록 퍼즐", "Block Puzzle"],
+  ["sudoku", "스도쿠", "Sudoku"],
+  ["nonogram", "네모네모 로직", "Nonogram"],
+  ["spot", "틀린그림찾기", "Spot the Difference"],
+  ["mahjong", "마작 솔리테어", "Mahjong Solitaire"],
+  ["solitaire", "카드 솔리테어", "Solitaire"],
+  ["baseball", "숫자 야구", "Number Baseball"],
+];
